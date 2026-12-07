@@ -16,4 +16,5 @@ npm-debug.log*
 *.log
 
 Dockerfile
-nginx.conf
+# `nginx.conf` исключать нельзя: Dockerfile кладёт его в образ как
+# конфигурацию nginx, и без него образ не собирается.
